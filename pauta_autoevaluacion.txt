@@ -1,0 +1,28 @@
+================================================================================
+PAUTA DE AUTOEVALUACIÓN - ENCARGO 3 (UNIDAD N°3)
+ASIGNATURA: PROGRAMACIÓN WEB / DISEÑO WEB
+INSTITUCIÓN: IPLACEX
+ESTUDIANTE: Dai Isidora
+================================================================================
+
+Escala de Valoración:
+- Completamente logrado: 4 puntos
+- Medianamente logrado:  3 puntos
+- Parcialmente logrado:  2 puntos
+- No logrado:            0 puntos
+
+--------------------------------------------------------------------------------
+CRITERIOS DE REVISIÓN                                    | PUNTAJE ASIGNADO
+--------------------------------------------------------------------------------
+1. Incorporé los elementos básicos de Python            | 4 (Completamente logrado)
+2. Codifiqué correctamente los requerimientos           | 4 (Completamente logrado)
+   solicitados para el encargo.                          |
+3. Utilicé correctamente los comandos de GIT            | 4 (Completamente logrado)
+   para subir el proyecto a mi repositorio.              |
+4. Finalicé la actividad, comprendiendo cada            | 4 (Completamente logrado)
+   uno de los ejercicios desarrollados.                  |
+5. Logré el objetivo planteado para esta actividad       | 4 (Completamente logrado)
+--------------------------------------------------------------------------------
+PUNTAJE TOTAL:   20 puntos
+PUNTAJE OBTENIDO: 20 puntos obtenidos (100% - Completamente Logrado)
+================================================================================

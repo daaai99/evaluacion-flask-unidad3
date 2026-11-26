@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Evaluación Unidad 3 - Flask{% endblock %}</title>
+    <!-- Carga de archivo CSS en carpeta static según criterio de evaluación -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+<body>
+    <main>
+        {% block content %}
+        <!-- Contenido dinámico inyectado por las plantillas hijas -->
+        {% endblock %}
+    </main>
+</body>
+</html>
