@@ -6,7 +6,5 @@ ESTUDIANTE: Dai Isidora
 ================================================================================
 
 ENLACE AL REPOSITORIO DE GITHUB:
-https://github.com/dai-isidora/evaluacion-flask-unidad3
-
-(Nota: En caso de haber creado el repositorio con otro nombre, reemplace el enlace anterior por la URL correspondiente de su repositorio).
+https://github.com/daaai99/evaluacion-flask-unidad3
 ================================================================================
